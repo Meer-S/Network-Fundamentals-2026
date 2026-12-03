@@ -1,4 +1,5 @@
 # Palo Alto PA-820 Firewall Study Guide
+<img width="1000" height="500" alt="PA820" src="https://github.com/user-attachments/assets/92b5622d-f051-4405-8a62-fd57e1d07cb3" />
 
 ## Overview
 
